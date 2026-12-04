@@ -10,7 +10,7 @@ flip their signs in the acquisition function.
 We also replaced pure random warmup with Latin Hypercube Sampling (LHS) to
 get better initial coverage of the 29-dimensional design space.
 
-Additionally, we fixed the random subsampling bug from v1: instead of sampling
+We also fixed the random subsampling bug from v1: instead of sampling
 3000 random candidates for Pareto, we now take the TOP-K by UCB value per
 objective, which guarantees we don't miss good candidates.
 
